@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Environment file (do NOT bake secrets into image)
+.env
+
+# Git
+.git
+.gitignore
+
+# Local generated files
+generated_game/
+
+# OS files
+.DS_Store
+Thumbs.db
